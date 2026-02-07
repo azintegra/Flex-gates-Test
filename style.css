@@ -1,0 +1,11 @@
+
+body { font-family: system-ui; background:#0b0b0b; color:white; padding:1rem; }
+input { width:100%; padding:1rem; border-radius:12px; margin-bottom:1rem; background:#111; color:white; border:1px solid #333; }
+.tabs { display:grid; grid-template-columns:1fr 1fr; gap:0.5rem; margin-bottom:1rem; }
+.tab { padding:0.6rem; border-radius:999px; background:#222; color:white; border:1px solid #333; }
+.tab.active { background:#3b82f6; }
+.group { background:#151515; border:1px solid #333; border-radius:16px; margin-bottom:1rem; }
+.group-header { padding:1rem; display:flex; justify-content:space-between; cursor:pointer; }
+.group-body { display:none; padding:1rem; border-top:1px solid #333; }
+.address { margin-bottom:1rem; }
+.small-note { color:#aaa; font-size:0.9rem; }

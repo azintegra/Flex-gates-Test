@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Amazon Flex — Gate & Locker Codes</title>
+  <meta name="theme-color" content="#111" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+</head>
+<body>
+  <header>
+    <h1>Amazon Flex — Gate & Locker Codes</h1>
+    <input type="text" id="search" placeholder="Search by address, apartment, community, or cc" />
+    <div class="tabs">
+      <button class="tab active" data-tab="apartments">🏢 Apartments</button>
+      <button class="tab" data-tab="residential">🏠 Residential</button>
+      <button class="tab" data-tab="businesses">🏪 Businesses</button>
+      <button class="tab" data-tab="all">📍 All</button>
+    </div>
+    <div id="summary"></div>
+  </header>
+  <main id="list"></main>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
